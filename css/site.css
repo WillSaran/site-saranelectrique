@@ -565,3 +565,11 @@ html,body{overflow-x:clip;max-width:100%}
 /* v8.0 : le slogan remplit la colonne (Fraunces serré ≈ 10,4 em pour la phrase) */
 .hero6:not(.fam-hero) h1{font-size:min(96px,9.2cqi)!important;letter-spacing:-.025em!important}
 .hero6:not(.fam-hero) p{max-width:600px!important}
+/* À propos : 6 appartenances en grille 3 × 2 */
+.badges6{display:grid;grid-template-columns:repeat(3,1fr)!important;gap:14px}
+.badges6 .badge{display:flex;flex-direction:column;gap:6px;padding:20px 22px!important;min-height:128px}
+.badges6 .badge b{font-family:Fraunces,Georgia,serif!important;font-weight:500;font-size:22px}
+.badges6 .badge span{font-size:14px;line-height:1.5;color:#4A3E36}
+.badges6 .badge small{margin-top:auto;font-size:12.5px;font-weight:600;color:var(--terra)!important}
+@media(max-width:760px){.badges6{grid-template-columns:repeat(2,1fr)!important}}
+@media(max-width:460px){.badges6{grid-template-columns:1fr!important}}
