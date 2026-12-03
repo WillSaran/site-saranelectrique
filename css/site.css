@@ -143,7 +143,7 @@ img{max-width:100%}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.mini,.mini img,.btn-cta{transition:none}}
 /* bandeau défilant */
 .marquee{background:#141414;color:#fff;overflow:hidden;white-space:nowrap;border-top:3px solid #A95631}
-.marquee-track{display:inline-flex;gap:0;animation:mq 38s linear infinite;padding:16px 0}
+.marquee-track{display:inline-flex;gap:0;animation:mq 76s linear infinite;padding:16px 0}
 .marquee:hover .marquee-track{animation-play-state:paused}
 .marquee span{font-family:Montserrat,sans-serif;font-weight:700;font-size:20px;letter-spacing:.04em;text-transform:uppercase;padding:0 26px}
 .marquee span::after{content:"✦";color:#A95631;margin-left:52px}
