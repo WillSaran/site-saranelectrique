@@ -43,7 +43,7 @@
 
   // Plan (projets généraux)
   var SYM={P:'<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11" fill="#fff" stroke="#141414" stroke-width="2.5"/><line x1="10.5" y1="9" x2="10.5" y2="19" stroke="#141414" stroke-width="2.5"/><line x1="17.5" y1="9" x2="17.5" y2="19" stroke="#141414" stroke-width="2.5"/></svg>',
-    L:'<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="#FA890D" opacity=".35"/><circle cx="15" cy="15" r="8" fill="#FA890D" stroke="#141414" stroke-width="2"/></svg>',
+    L:'<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="#D9731E" opacity=".35"/><circle cx="15" cy="15" r="8" fill="#D9731E" stroke="#141414" stroke-width="2"/></svg>',
     S:'<span class="sym" style="background:#141414;color:#fff">S</span>',
     B:'<span class="sym" style="background:#995000;color:#fff;width:34px;font-size:12px">VE</span>',
     X:'<span class="sym" style="border:2px dashed #999;color:#4D4D4D">×</span>'};
@@ -63,7 +63,7 @@
   function updDist(){
     var d=$('#dist');
     if(line){map.removeLayer(line);line=null;}
-    if(markers.borne&&markers.panneau){var P=markers.panneau.getLatLng(),B=markers.borne.getLatLng(),K=L.latLng(P.lat,B.lng);line=L.polyline([P,K,B],{color:'#FA890D',weight:4,dashArray:'8 6'}).addTo(map);var m=P.distanceTo(K)+K.distanceTo(B);st.dist=Math.round(m*3.281);d.textContent='≈ '+st.dist+' ft ('+Math.round(m)+' m)';}
+    if(markers.borne&&markers.panneau){var P=markers.panneau.getLatLng(),B=markers.borne.getLatLng(),K=L.latLng(P.lat,B.lng);line=L.polyline([P,K,B],{color:'#D9731E',weight:4,dashArray:'8 6'}).addTo(map);var m=P.distanceTo(K)+K.distanceTo(B);st.dist=Math.round(m*3.281);d.textContent='≈ '+st.dist+' ft ('+Math.round(m)+' m)';}
     else{st.dist=null;d.textContent=markers.borne?'Place the panel':'Place the charger';}
   }
   function placeMarker(kind,latlng){
@@ -83,7 +83,7 @@
         L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:21,maxNativeZoom:19,attribution:'Imagery © Esri'}).addTo(map);
         map.on('click',function(e){placeMarker(st.mt,e.latlng);});
       } else { map.setView(c,19); setTimeout(function(){map.invalidateSize();},50); }
-      L.circleMarker(c,{radius:5,color:'#fff',weight:2,fillColor:'#FA890D',fillOpacity:1}).addTo(map);
+      L.circleMarker(c,{radius:5,color:'#fff',weight:2,fillColor:'#D9731E',fillOpacity:1}).addTo(map);
       updDist();
     });
   }
