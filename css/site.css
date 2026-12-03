@@ -484,3 +484,18 @@ img[src$="borne-flo.jpg"]{object-position:45% 45%!important}
 img[src$="real-walk-in.jpg"]{object-position:50% 35%!important}
 #services.sable6{background:#E4D6C6!important;box-shadow:0 0 0 100vmax #E4D6C6!important}
 #services.sable6::before{left:-100vmax;right:-100vmax}
+/* v7.4 : cartes services de l'accueil plus compactes (6 visibles d'un coup) */
+#services .svc-grid>div img{aspect-ratio:2/1!important}
+#services .svc-grid{gap:22px 24px}
+#services .svc-grid>div>div{padding-top:10px!important;gap:5px!important}
+#services .svc-grid h3{font-size:19px!important;padding-bottom:7px}
+#services .svc-grid p{font-size:14px!important;line-height:1.45!important}
+#services .svc-grid a{font-size:13.5px!important;padding-top:2px!important}
+#services .h6{margin-bottom:24px!important}
+#services .svc-grid img[src$="sigen-batterie-mur.jpg"]{object-position:62% 30%!important}
+#services .svc-grid img[src$="salle-a-manger.jpg"]{object-position:40% 32%!important}
+#services .svc-grid img[src$="lustre-soir.jpg"]{object-position:40% 48%!important}
+#services .svc-grid img[src$="panneau.jpg"]{object-position:50% 35%!important}
+#services .svc-grid img[src$="borne-flo.jpg"]{object-position:50% 40%!important}
+#services .svc-grid>div img{aspect-ratio:5/2!important}
+#services .svc-grid img[src$="sigen-batterie-mur.jpg"]{object-position:60% 14%!important}
