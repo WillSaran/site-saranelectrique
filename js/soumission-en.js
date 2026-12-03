@@ -2,17 +2,17 @@
   var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
   function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   function I(n){return '/img/'+n+'.jpg';}
-  var SECT=[['residentiel','Residential',I('escalier'),'For your home’s electrical safety and comfort: renovation, new construction, EV charger, pool and more.'],
+  var SECT=[['residentiel','Residential',I('salle-a-manger'),'For your home’s electrical safety and comfort: renovation, new construction, EV charger, pool and more.'],
     ['commercial','Commercial',I('commerce'),'For your offices, stores and buildings: lighting, maintenance, renovation and new projects.']];
-  var PROJ={residentiel:[['renovation','Renovation',I('cuisine'),'Kitchen, basement, bathroom: we adapt your electrical system to your new space.'],
-      ['neuf','New construction',I('multiplex'),'House, plex or addition: complete wiring, from the panel to the fixtures.'],
-      ['entree','Electrical service',I('filage-ext'),'Service and panel upgrades, new circuits.'],
-      ['borne','EV charger',I('camion-maison'),'Level 2 charger at home: place it on your house, we estimate the cable.'],
+  var PROJ={residentiel:[['renovation','Renovation',I('salle-a-manger'),'Kitchen, basement, bathroom: we adapt your electrical system to your new space.'],
+      ['neuf','New construction',I('real-multiplex-nuit'),'House, plex or addition: complete wiring, from the panel to the fixtures.'],
+      ['entree','Electrical service',I('panneau-m'),'Service and panel upgrades, new circuits.'],
+      ['borne','EV charger',I('borne-flo-m'),'Level 2 charger at home: place it on your house, we estimate the cable.'],
       ['piscine','Pool and hot tub',I('exterieur-nuit'),'Power, grounding and lighting for your backyard.'],
       ['generatrice','Generator transfer panel',I('camion-nuit'),'Transfer panel to connect your generator during outages.'],
-      ['batterie','Battery, solar & EV charging',I('sigen-panne'),'Sigenergy backup battery, solar panels and EV charging connected: keep the power on during outages.'],
-      ['chauffage','Heating and thermostats',I('corridor'),'Baseboards, convectors and electronic or smart thermostats.'],
-      ['service','Service call / Other',I('camions'),'Repairs, outages, a dead outlet or any other need.']],
+      ['batterie','Battery, solar & EV charging',I('sigen-batterie-mur-m'),'Sigenergy backup battery, solar panels and EV charging connected: keep the power on during outages.'],
+      ['chauffage','Heating and thermostats',I('thermostat-sinope-m'),'Baseboards, convectors and electronic or smart thermostats.'],
+      ['service','Service call / Other',I('pince-boite-m'),'Repairs, outages, a dead outlet or any other need.']],
     commercial:[['eclairage','Lighting upgrade',I('commerce'),'LED conversion and new fixtures to cut costs and light better.'],
       ['entretien','Commercial maintenance',I('camions'),'Preventive and corrective maintenance to keep your installations safe.'],
       ['reno-comm','Commercial renovation',I('corridor'),'Fit-ups for spaces, offices and stores.'],

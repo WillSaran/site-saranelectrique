@@ -2,17 +2,17 @@
   var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
   function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   function I(n){return '/img/'+n+'.jpg';}
-  var SECT=[['residentiel','Résidentiel',I('escalier'),'Pour la sécurité électrique et le confort de votre foyer : rénovation, construction neuve, borne, piscine et plus.'],
+  var SECT=[['residentiel','Résidentiel',I('salle-a-manger'),'Pour la sécurité électrique et le confort de votre foyer : rénovation, construction neuve, borne, piscine et plus.'],
     ['commercial','Commercial',I('commerce'),'Pour vos locaux, commerces et bâtiments : éclairage, entretien, rénovation et projets neufs.']];
-  var PROJ={residentiel:[['renovation','Rénovation',I('cuisine'),'Cuisine, sous-sol, salle de bain : on adapte votre électricité à votre nouvel espace.'],
-      ['neuf','Construction neuve',I('multiplex'),'Maison, plex ou agrandissement : filage complet, du panneau aux luminaires.'],
-      ['entree','Entrée électrique',I('filage-ext'),'Mise à niveau de l’entrée et du panneau, ajout de circuits.'],
-      ['borne','Borne de recharge',I('camion-maison'),'Borne niveau 2 à la maison : placez-la sur votre maison, on estime le câble.'],
+  var PROJ={residentiel:[['renovation','Rénovation',I('salle-a-manger'),'Cuisine, sous-sol, salle de bain : on adapte votre électricité à votre nouvel espace.'],
+      ['neuf','Construction neuve',I('real-multiplex-nuit'),'Maison, plex ou agrandissement : filage complet, du panneau aux luminaires.'],
+      ['entree','Entrée électrique',I('panneau-m'),'Mise à niveau de l’entrée et du panneau, ajout de circuits.'],
+      ['borne','Borne de recharge',I('borne-flo-m'),'Borne niveau 2 à la maison : placez-la sur votre maison, on estime le câble.'],
       ['piscine','Piscine et spa',I('exterieur-nuit'),'Alimentation, mise à la terre et éclairage pour votre cour.'],
       ['generatrice','Panneau pour génératrice',I('camion-nuit'),'Panneau de transfert pour brancher votre génératrice pendant les pannes.'],
-      ['batterie','Batterie, solaire et borne',I('sigen-panne'),'Batterie de secours Sigenergy, panneaux solaires et borne reliés : gardez le courant pendant les pannes.'],
-      ['chauffage','Chauffage et thermostats',I('corridor'),'Plinthes, convecteurs et thermostats électroniques ou intelligents.'],
-      ['service','Appel de service / Autre',I('camions'),'Dépannage, panne, prise qui ne fonctionne plus ou tout autre besoin.']],
+      ['batterie','Batterie, solaire et borne',I('sigen-batterie-mur-m'),'Batterie de secours Sigenergy, panneaux solaires et borne reliés : gardez le courant pendant les pannes.'],
+      ['chauffage','Chauffage et thermostats',I('thermostat-sinope-m'),'Plinthes, convecteurs et thermostats électroniques ou intelligents.'],
+      ['service','Appel de service / Autre',I('pince-boite-m'),'Dépannage, panne, prise qui ne fonctionne plus ou tout autre besoin.']],
     commercial:[['eclairage','Mise à niveau de l’éclairage',I('commerce'),'Conversion DEL et nouveaux luminaires pour réduire vos coûts et mieux éclairer.'],
       ['entretien','Entretien commercial',I('camions'),'Entretien préventif et correctif pour garder vos installations sécuritaires.'],
       ['reno-comm','Rénovation commerciale',I('corridor'),'Réaménagement de local, bureau ou commerce.'],
