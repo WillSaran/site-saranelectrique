@@ -332,5 +332,34 @@ div:has(>.cta6){padding-bottom:0!important}
 [style*="background: #0A0A0A"] a{color:var(--creme)}
 .hero2 .btn-outline,.sg-hero .btn-outline,.hero6 .btn-outline,.dark6 .btn-outline,[style*="background: #141414"] .btn-outline,.sg-hero a[style*="border"]{color:var(--creme)!important;border-color:rgba(245,236,224,.5)!important}
 .sg-hero a[style*="border"]:hover,.hero2 .btn-outline:hover,.sg-hero .btn-outline:hover{background:rgba(255,255,255,.06)!important}
-/* v6.2 : tout 20 % plus petit sur ordinateur */
-@media (min-width:900px){html{zoom:.8}}
+/* ===== v6.3 : grosseurs rééquilibrées (titres et boutons plus petits, texte courant lisible) ===== */
+.site-head img[data-img="logo"]{width:46px!important;height:46px!important}
+.site-head>div{padding-top:10px!important;padding-bottom:10px!important}
+.site-head .nav-a,.site-head .nav-top{font-size:14px}
+.btn-cta{padding:9px 16px!important;font-size:14px!important}
+.hero6 h1{font-size:clamp(38px,4.4vw,58px)!important;margin-bottom:18px}
+.hero6 p{font-size:17px!important;margin-bottom:26px;max-width:440px}
+.hero6-in{min-height:420px}.hero6-img{min-height:420px}
+.hero6-txt{padding-top:40px!important;padding-bottom:40px!important}
+.hero2 h1,.sg-hero h1{font-size:clamp(32px,3.4vw,42px)!important}
+.hero2 p,.sg-hero p{font-size:17px!important}
+h2[style*="font-size:36px"],h2[style*="font-size: 36px"],h2[style*="font-size:34px"],h2[style*="font-size: 34px"]{font-size:30px!important}
+h2[style*="font-size:32px"],h2[style*="font-size: 32px"],h2[style*="font-size:30px"]{font-size:27px!important}
+.h6{font-size:clamp(28px,2.8vw,36px)!important}
+#services .svc-grid h3{font-size:21px!important}
+.why h3,h3[style*="font-size: 21px"]{font-size:19px!important}
+.eyebrow{font-size:12px;margin-bottom:16px;padding-bottom:12px}.eyebrow::after{width:48px}
+.btn-terra,.btn-orange,.btn-dark,.btn-outline{padding:12px 20px!important;font-size:15px!important}
+a[style*="padding: 16px 24px"]{padding:12px 20px!important;font-size:15px!important}
+.marquee span{font-size:14px!important;letter-spacing:.12em!important;font-weight:600!important;padding:0 20px!important}
+.marquee span::after{margin-left:40px!important;color:var(--orange)!important}
+.marquee-track{padding:11px 0!important}
+.trust6{font-size:14px}.trust6 span{padding:13px 38px}
+.prose p,.prose li{font-size:16px}
+[style*="padding: 72px 24px"],[style*="padding: 56px 24px 72px"]{padding-top:56px!important;padding-bottom:56px!important}
+#services.sable6{padding-top:48px!important;padding-bottom:52px!important}
+#realisations.dark6{padding-top:52px!important;padding-bottom:52px!important}
+.cta6{padding:28px 32px!important}.cta6 h2{font-size:27px!important}
+.site-head img[data-img="logo"]{flex-shrink:0;min-width:46px}
+.site-head a:has(>img[data-img="logo"]){flex-shrink:0}
+@media(max-width:560px){.vsep{display:none}.hero6-cta{gap:14px}.site-head img[data-img="logo"]{width:40px!important;height:40px!important;min-width:40px}}
