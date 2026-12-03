@@ -579,3 +579,9 @@ html,body{overflow-x:clip;max-width:100%}
 .chr-all{background:linear-gradient(160deg,#2C1F18,#1C130F)!important;border-color:#2C1F18!important}
 .chr-all span,.chr-all em{color:var(--creme)!important}.chr-all b{color:#EBA978!important}
 .chr img{height:auto!important;aspect-ratio:3/4;object-fit:cover;object-position:center top!important}
+/* Chroniques : rangées de 4, bandeau « Suivez » horizontal en bas */
+.chr-follow{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:28px;padding:28px 32px;border-radius:4px;text-decoration:none;
+  background:radial-gradient(ellipse 50% 120% at 90% 0%,rgba(169,86,49,.28),transparent 65%),linear-gradient(160deg,#2C1F18,#1C130F);color:var(--creme);position:relative;overflow:hidden}
+.chr-follow span{display:block;font-family:Fraunces,Georgia,serif;font-size:26px;color:var(--creme);margin-bottom:6px}
+.chr-follow em{font-style:normal;color:rgba(245,236,224,.82);font-size:15px;line-height:1.55;max-width:620px;display:block}
+.chr-follow b.btn-terra{flex-shrink:0}
