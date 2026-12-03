@@ -472,3 +472,15 @@ img[src$="real-lustre-verre.jpg"]{object-position:50% 62%!important}
 img[src$="equipe.jpg"]{object-position:50% 45%!important}
 img[src$="gala-equipe.jpg"]{object-position:50% 30%!important}
 @media(max-width:860px){.hero6-img{aspect-ratio:1/1}.fam-hero .hero6-img{aspect-ratio:4/3}img[src$="equipe.jpg"]{object-position:35% 45%!important}}
+/* v7.3 : bouton soumission blanc + cadrages des nouvelles photos */
+.site-head .btn-cta{background:#FFF8EF!important;color:var(--espresso)!important;border:1px solid #FFF8EF!important;font-weight:700!important;box-shadow:0 0 0 0 rgba(255,255,255,0),0 4px 14px rgba(0,0,0,.25)}
+.site-head .btn-cta:hover{background:#fff!important;box-shadow:0 0 0 2px rgba(255,255,255,.9),0 0 26px 6px rgba(255,255,255,.55)!important;text-shadow:none}
+img[src$="thermostat-sinope.jpg"]{object-position:55% 45%!important}
+img[src$="salle-a-manger.jpg"]{object-position:45% 35%!important}
+img[src$="panneau.jpg"]{object-position:50% 40%!important}
+img[src$="real-multiplex-nuit.jpg"]{object-position:50% 45%!important}
+img[src$="sigen-batterie-mur.jpg"]{object-position:50% 40%!important}
+img[src$="borne-flo.jpg"]{object-position:45% 45%!important}
+img[src$="real-walk-in.jpg"]{object-position:50% 35%!important}
+#services.sable6{background:#E4D6C6!important;box-shadow:0 0 0 100vmax #E4D6C6!important}
+#services.sable6::before{left:-100vmax;right:-100vmax}
