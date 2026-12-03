@@ -332,3 +332,5 @@ div:has(>.cta6){padding-bottom:0!important}
 [style*="background: #0A0A0A"] a{color:var(--creme)}
 .hero2 .btn-outline,.sg-hero .btn-outline,.hero6 .btn-outline,.dark6 .btn-outline,[style*="background: #141414"] .btn-outline,.sg-hero a[style*="border"]{color:var(--creme)!important;border-color:rgba(245,236,224,.5)!important}
 .sg-hero a[style*="border"]:hover,.hero2 .btn-outline:hover,.sg-hero .btn-outline:hover{background:rgba(255,255,255,.06)!important}
+/* v6.2 : tout 20 % plus petit sur ordinateur */
+@media (min-width:900px){html{zoom:.8}}
