@@ -543,3 +543,8 @@ html,body{overflow-x:clip;max-width:100%}
 .ct6-cta .btn-outline:hover{background:rgba(255,255,255,.08)!important}
 @media(max-width:860px){.ct6{grid-template-columns:1fr;gap:36px}.ct6-photo img{aspect-ratio:4/3}.ct6-row{grid-template-columns:1fr;gap:4px}}
 .slogan6{display:block;font-family:Fraunces,Georgia,serif;font-style:italic;font-size:17px;color:#EBA978;margin:2px 0 8px}
+/* Slogan sur une seule ligne, taille ajustée à la colonne */
+.hero6-in{grid-template-columns:minmax(0,52%) minmax(0,48%)}
+.hero6-txt{container-type:inline-size;padding-right:36px!important}
+.hero6:not(.fam-hero) h1{white-space:nowrap;font-size:min(60px,6.2cqi)!important;line-height:1.05}
+@media(max-width:860px){.hero6-in{grid-template-columns:1fr}}
