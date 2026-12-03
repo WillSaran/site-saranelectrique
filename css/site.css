@@ -211,3 +211,36 @@ body>div[style*="#F4F4F4"]{background:transparent!important}
   background-repeat:no-repeat;
   background-size:100% 100%,calc(35% + var(--sp,0) * 60%) 100%,calc(90% + var(--sp,0) * 110%) 100%}
 @media (prefers-reduced-motion:reduce){.bg-sweep{background-size:100% 100%,60% 100%,140% 100%}}
+
+/* ===== Thème v5 « sobre » — inspiré d'eclairagesaran.com ===== */
+:root{--ink:#1c1714;--muted:rgba(28,23,20,.70);--line:#E6DED5;--paper:#FAF7F3;--brun:#2B1F18;--ease:cubic-bezier(.2,.7,.2,1)}
+body{background:var(--paper);color:var(--ink);letter-spacing:.1px}
+h1,h2{font-family:Fraunces,Georgia,serif!important;font-weight:500!important;letter-spacing:-.015em}
+h3{font-family:Inter,system-ui,sans-serif;font-weight:600}
+.hero2 h1{font-weight:500!important}
+.prose p,.prose li{color:#3d3631}
+.bg-sweep{background-image:linear-gradient(to top,var(--paper) 8%,rgba(250,247,243,0) 75%),linear-gradient(130deg,#EFE7DE 15%,rgba(0,0,0,0) 15%),linear-gradient(130deg,#F4EEE7 30%,rgba(0,0,0,0) 30%)!important}
+body>div[style*="#F4F4F4"]{background:transparent!important}
+/* Boutons plus fins */
+.btn-dark,.btn-orange,.btn-outline,.btn-cta{border-radius:6px!important;letter-spacing:.3px}
+.btn-outline{background:transparent!important;border:1px solid var(--ink)!important}
+.btn-outline:hover{background:var(--ink)!important;color:#fff!important;border-color:var(--ink)!important}
+/* Coins plus discrets */
+.svc-grid>div,.pcard2,.avis,.badge,.real-fig,.card{border-radius:10px!important}
+[style*="border-radius: 20px"],[style*="border-radius:20px"],[style*="border-radius: 24px"],[style*="border-radius:24px"]{border-radius:14px!important}
+.svc-grid>div,.pcard2,.avis,.badge{border-color:var(--line)!important;transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.svc-grid>div:hover,.pcard2:hover,.avis:hover,.badge:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(43,31,24,.10)}
+/* Section Services sur fond brun chaud, pleine largeur */
+#services{background:var(--brun);box-shadow:0 0 0 100vmax var(--brun);clip-path:inset(0 -100vmax);padding-top:72px!important;padding-bottom:72px!important}
+#services>h2{color:#F6EFE7;text-align:center}
+#services .svc-grid>div{border-color:transparent!important}
+/* Apparition au défilement, façon boutique */
+.sv{opacity:0;transform:translateY(2rem);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.sv.in{opacity:1;transform:none}
+.sv-img{overflow:hidden}
+.sv-zoom{transform:scale(1.08);transition:transform 1.6s var(--ease)}
+.sv-zoom.in{transform:scale(1)}
+@media (prefers-reduced-motion:reduce){.sv,.sv-zoom{opacity:1!important;transform:none!important;transition:none!important}}
+/* Noirs → brun chaud (comme les affiches) */
+.hero2,[style*="background: #141414"],[style*="background:#141414"],[style*="background-color: #141414"]{background:var(--brun)!important}
+.marquee,[class*="marquee"]{background:#211812!important}
