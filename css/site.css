@@ -550,5 +550,5 @@ html,body{overflow-x:clip;max-width:100%}
 @media(max-width:860px){.hero6-in{grid-template-columns:1fr}}
 .hero6:not(.fam-hero) .hero6-in{grid-template-columns:minmax(0,60%) minmax(0,40%)}
 .hero6:not(.fam-hero) .hero6-txt{padding-right:28px!important}
-.hero6:not(.fam-hero) h1{letter-spacing:-.03em!important;font-size:min(72px,6.35cqi)!important}
+.hero6:not(.fam-hero) h1{letter-spacing:-.03em!important;font-size:min(72px,6.1cqi)!important}
 @media(max-width:860px){.hero6:not(.fam-hero) .hero6-in{grid-template-columns:1fr}}
