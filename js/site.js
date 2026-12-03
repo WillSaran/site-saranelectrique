@@ -29,7 +29,7 @@
   var tk=false;function sw(){tk=false;var h=document.documentElement.scrollHeight-window.innerHeight;document.documentElement.style.setProperty('--sp',h>0?Math.min(1,window.scrollY/h).toFixed(4):0);}
   window.addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(sw);}},{passive:true});window.addEventListener('resize',sw);sw();
   // Diaporama de l'accueil
-  document.querySelectorAll('.hero-slides').forEach(function(box){var im=box.querySelectorAll('img');if(im.length<2)return;var i=0;setInterval(function(){im[i].classList.remove('on');i=(i+1)%im.length;im[i].classList.add('on');},4500);});
+  document.querySelectorAll('.hero-slides').forEach(function(box){var im=box.querySelectorAll('img');if(im.length<2)return;var i=0;setInterval(function(){var n=(i+1)%im.length,o=im[i];o.classList.add('prev');o.classList.remove('on');im[n].classList.add('on');setTimeout(function(){o.classList.remove('prev');},2600);i=n;},6500);});
 })();
 /* v7 : lueur qui suit la souris dans les hauts de page */
 (function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches||matchMedia('(hover: none)').matches)return;
