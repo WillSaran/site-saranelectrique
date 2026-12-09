@@ -45,7 +45,7 @@
   var SYM={P:'<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="11" fill="#fff" stroke="#141414" stroke-width="2.5"/><line x1="10.5" y1="9" x2="10.5" y2="19" stroke="#141414" stroke-width="2.5"/><line x1="17.5" y1="9" x2="17.5" y2="19" stroke="#141414" stroke-width="2.5"/></svg>',
     L:'<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="#D9731E" opacity=".35"/><circle cx="15" cy="15" r="8" fill="#D9731E" stroke="#141414" stroke-width="2"/></svg>',
     S:'<span class="sym" style="background:#141414;color:#fff">S</span>',
-    B:'<span class="sym" style="background:#995000;color:#fff;width:34px;font-size:12px">VE</span>',
+    B:'<span class="sym" style="background:#AD541F;color:#fff;width:34px;font-size:12px">VE</span>',
     X:'<span class="sym" style="border:2px dashed #999;color:#4D4D4D">×</span>'};
   var NAMES={P:'prise',L:'lumière',S:'interrupteur',B:'borne'};
   var tools=[['P','Prise'],['L','Lumière encastrée'],['S','Interrupteur'],['B','Borne de recharge'],['X','Gomme']];

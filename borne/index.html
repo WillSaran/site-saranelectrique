@@ -17,7 +17,7 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <style>
 /* Mêmes couleurs et polices que le site saranelectrique.com */
-:root{--ink:#141414;--mute:#4D4D4D;--line:#E3E3E3;--bg:#F4F4F4;--card:#fff;--orange:#A95631;--soft:#FDEBD7}
+:root{--ink:#141414;--mute:#4D4D4D;--line:#E3E3E3;--bg:#F4F4F4;--card:#fff;--orange:#AD541F;--soft:#FDEBD7}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
@@ -33,7 +33,7 @@ header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1
 .steps{display:flex;gap:8px;flex-wrap:wrap}
 .step{padding:8px 14px;border-radius:999px;font-size:14px;font-weight:600;color:#A6A6A6;border:1px solid #333}
 .step.on{background:var(--orange);color:var(--ink);border-color:var(--orange)}.step.done{background:#333;color:#fff}
-.step[data-s]{cursor:pointer;font-family:inherit;background:transparent;-webkit-tap-highlight-color:rgba(169,86,49,.3);touch-action:manipulation}button.step.done{background:#333}.step[data-s]:hover{border-color:var(--orange);color:#fff}
+.step[data-s]{cursor:pointer;font-family:inherit;background:transparent;-webkit-tap-highlight-color:rgba(241,138,44,.3);touch-action:manipulation}button.step.done{background:#333}.step[data-s]:hover{border-color:var(--orange);color:#fff}
 @media(max-width:640px){header .wrap{flex-wrap:wrap;row-gap:10px}.steps{width:100%;flex-wrap:nowrap;gap:6px}.step{flex:1 1 0;min-width:0;text-align:center;padding:6px 6px;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 .hero{background:var(--ink);color:#fff}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:28px 40px}
@@ -54,20 +54,20 @@ main .wrap{padding-block:36px 64px}
 #adr-list li{padding:10px 12px;border-radius:8px;cursor:pointer}
 #adr-list li:hover,#adr-list li:focus{background:var(--soft);outline:0}
 .adr-ok{color:#1d7a46;font-size:13px;font-weight:600}
-.adr-alt{font-size:14px;color:var(--mute);margin:8px 0 0;line-height:1.7}.adr-alt button{background:none;border:0;padding:0;font:inherit;font-weight:600;color:#995000;text-decoration:underline;cursor:pointer}
-#adr-list li.alt{color:#995000;font-weight:600;border-top:1px solid var(--line);margin-top:4px}
+.adr-alt{font-size:14px;color:var(--mute);margin:8px 0 0;line-height:1.7}.adr-alt button{background:none;border:0;padding:0;font:inherit;font-weight:600;color:#AD541F;text-decoration:underline;cursor:pointer}
+#adr-list li.alt{color:#AD541F;font-weight:600;border-top:1px solid var(--line);margin-top:4px}
 .cols{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
 .cols>.left{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:12px}
 .cols>.right{flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:18px}
 .tool{display:flex;align-items:center;gap:10px;padding:10px 14px;min-height:48px;border-radius:12px;cursor:pointer;font-weight:600;font-size:15px;font-family:inherit;color:var(--ink);background:#fff;border:2px solid var(--line)}
 .tool.on{background:var(--soft);border-color:var(--ink)}
 .pin{width:28px;height:28px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:11px;color:#fff;border:2px solid #fff}
-.pin-b{background:#995000}.pin-p{background:var(--ink)}
+.pin-b{background:#AD541F}.pin-p{background:var(--ink)}
 .sw{width:14px;height:14px;border-radius:999px;border:2px solid #fff;box-shadow:0 0 0 1.5px var(--ink);flex:none}
-.sw-b{background:#22a35a}.sw-p{background:#A95631}
+.sw-b{background:#22a35a}.sw-p{background:#AD541F}
 .mk{position:relative;width:0;height:0}
 .mk .dot{position:absolute;left:-8px;top:-8px;width:16px;height:16px;border-radius:999px;border:2.5px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.6);cursor:grab}
-.mk-b .dot{background:#22a35a}.mk-p .dot{background:#A95631}
+.mk-b .dot{background:#22a35a}.mk-p .dot{background:#AD541F}
 .mk svg{position:absolute;overflow:visible;pointer-events:none}
 .mk .lbl{position:absolute;white-space:nowrap;background:rgba(20,20,20,.9);color:#fff;font:700 13px Inter,sans-serif;padding:5px 10px;border-radius:999px;border:1.5px solid #fff;pointer-events:none}
 .mk-b svg{left:0;top:-46px}.mk-b .lbl{left:40px;top:-62px}
@@ -94,11 +94,11 @@ main .wrap{padding-block:36px 64px}
 .mapsteps ol{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
 .mapsteps li{display:flex;align-items:center;gap:10px;font-size:15px;padding:8px 10px;border-radius:10px;color:#6B6B6B}
 .mapsteps li .n{flex:0 0 28px;height:28px;border-radius:999px;border:2px solid #ccc;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
-.mapsteps li.cur{background:#FFF4E6;color:#141414;font-weight:600}.mapsteps li.cur .n{border-color:#A95631;background:#A95631;color:#141414}
+.mapsteps li.cur{background:#FFF4E6;color:#141414;font-weight:600}.mapsteps li.cur .n{border-color:#AD541F;background:#AD541F;color:#141414}
 .mapsteps li.done{color:#1d7a46}.mapsteps li.done .n{border-color:#1d7a46;background:#1d7a46;color:#fff}
 .mapsteps .rs{margin-top:10px;background:#fff;border:1.5px solid #141414;border-radius:999px;padding:8px 14px;font:inherit;font-weight:600;font-size:14px;cursor:pointer}
 .tap{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:440;pointer-events:none;background:rgba(20,20,20,.78);color:#fff;font-weight:700;padding:6px 12px;border-radius:999px;font-size:13px;white-space:nowrap;border:1.5px solid var(--orange);animation:pulse 1.6s ease-in-out infinite}
-@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(169,86,49,.7)}50%{box-shadow:0 0 0 8px rgba(169,86,49,0)}}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(241,138,44,.7)}50%{box-shadow:0 0 0 8px rgba(241,138,44,0)}}
 @media(max-width:560px){.tap{font-size:12px;bottom:22px}}
 @media(prefers-reduced-motion:reduce){.tap{animation:none}}
 .distbox{background:var(--ink);color:#fff;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:6px}
@@ -143,17 +143,17 @@ footer b{color:#fff}
 .avis blockquote{margin:0;color:#2b2b2b;line-height:1.55;font-size:15px}
 .avis figcaption{font-weight:700;font-size:16px;font-family:Montserrat,sans-serif}
 .avis .teaser{margin:0;color:#2b2b2b;line-height:1.5;font-size:15px}
-.avis details summary{cursor:pointer;color:#995000;font-weight:700;font-size:14px;list-style:none;display:inline-flex;align-items:center;gap:6px}
+.avis details summary{cursor:pointer;color:#AD541F;font-weight:700;font-size:14px;list-style:none;display:inline-flex;align-items:center;gap:6px}
 .avis details summary::-webkit-details-marker{display:none}
 .avis details .arr{display:inline-block;transition:transform .2s}
 .avis details[open] .arr{transform:rotate(180deg)}
 .avis details[open] summary{margin-bottom:8px}
 .avis details[open]~.teaser,.avis:has(details[open]) .teaser{display:none}
 .avis figcaption small{font-weight:500;color:#6B6B6B}
-.stars{color:#A95631;letter-spacing:2px;font-size:18px}
+.stars{color:#AD541F;letter-spacing:2px;font-size:18px}
 .avis-top{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;margin-bottom:22px}
 .avis-note{display:flex;align-items:center;gap:12px}.avis-note b{font-family:Montserrat,sans-serif;font-size:44px;line-height:1}
-#stars button{background:none;border:0;padding:0 2px;font-size:34px;line-height:1;color:#D0D0D0;cursor:pointer;touch-action:manipulation}#stars button.on{color:#A95631}
+#stars button{background:none;border:0;padding:0 2px;font-size:34px;line-height:1;color:#D0D0D0;cursor:pointer;touch-action:manipulation}#stars button.on{color:#AD541F}
 </style>
 <script>/* Langue auto selon le navigateur (garde le choix manuel FR/EN) */(function(){try{var ua=navigator.userAgent||'';if(/bot|crawl|spider|slurp|lighthouse|headless|preview/i.test(ua))return;var K='se-lang',p=null;try{p=localStorage.getItem(K)}catch(e){}document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[hreflang]');if(a){try{localStorage.setItem(K,a.getAttribute('hreflang').slice(0,2))}catch(_){}}},true);var cur=(document.documentElement.lang||'fr').slice(0,2).toLowerCase();var w=p||((navigator.languages&&navigator.languages[0])||navigator.language||'fr').slice(0,2).toLowerCase();if(w!=='en')w='fr';if(w===cur)return;var l=document.querySelector('link[rel="alternate"][hreflang^="'+w+'"]');if(!l)return;var u=new URL(l.href,location.href);if(u.pathname!==location.pathname)location.replace(u.pathname+location.search+location.hash);}catch(e){}})();</script>
 </head>
@@ -221,7 +221,7 @@ footer b{color:#fff}
           </div>
         </div>
         <p class="note" style="margin:0">Vous pouvez zoomer avec <b>+</b> et <b>−</b> (ou avec deux doigts).</p>
-        <div id="rotQ" hidden style="margin-top:8px;padding:0 2px"><p class="note" style="margin:0 0 4px">Seulement si votre maison apparaît de biais sur la photo : tournez le carré orange pour l’aligner sur les murs.</p><input id="rot" type="range" min="-45" max="45" step="1" value="0" style="width:100%;accent-color:#A95631" aria-label="Angle de la maison (facultatif)"></div>
+        <div id="rotQ" hidden style="margin-top:8px;padding:0 2px"><p class="note" style="margin:0 0 4px">Seulement si votre maison apparaît de biais sur la photo : tournez le carré orange pour l’aligner sur les murs.</p><input id="rot" type="range" min="-45" max="45" step="1" value="0" style="width:100%;accent-color:#AD541F" aria-label="Angle de la maison (facultatif)"></div>
         </div>
         <div id="manual" hidden>
           <p class="q">Distance approximative entre le panneau et la borne, en suivant les murs</p>
@@ -245,7 +245,7 @@ footer b{color:#fff}
     <p class="sub">Répondez à ce que vous savez : ce qui manque, on le confirmera avec vous.</p>
     <div class="card" style="max-width:820px;display:flex;flex-direction:column;gap:20px">
       <div><p class="q" style="margin-bottom:8px">Type de bâtiment <span style="font-weight:400;color:var(--mute)">(facultatif)</span></p><div class="pills" data-q="bat"></div>
-      <p class="note" id="bat-note" hidden style="margin:10px 0 0;max-width:720px;background:#FFF4E6;border:1px solid #A95631;border-radius:10px;padding:10px 12px;color:#4D4D4D">En condo, en appartement ou en plex, l’installation est souvent plus complexe : panneau et stationnement parfois éloignés, accord du syndicat ou du propriétaire, et possiblement un <b>contrôleur de charge</b> si la capacité électrique est limitée. On vous donne une estimation de départ, puis on évalue les travaux avec vous.</p></div>
+      <p class="note" id="bat-note" hidden style="margin:10px 0 0;max-width:720px;background:#FFF4E6;border:1px solid #AD541F;border-radius:10px;padding:10px 12px;color:#4D4D4D">En condo, en appartement ou en plex, l’installation est souvent plus complexe : panneau et stationnement parfois éloignés, accord du syndicat ou du propriétaire, et possiblement un <b>contrôleur de charge</b> si la capacité électrique est limitée. On vous donne une estimation de départ, puis on évalue les travaux avec vous.</p></div>
         <div><p class="q">Où sera la borne?</p><div class="pills" data-q="lieu"></div></div>
         <div><p class="q">Ampérage de votre panneau</p><div class="pills" data-q="amp"></div></div>
         <div><p class="q">Le câble passera…</p><div class="pills" data-q="passage"></div></div>
@@ -276,7 +276,7 @@ footer b{color:#fff}
       </div>
       <div class="fld" style="margin-top:14px;max-width:340px"><label for="f-tel">Téléphone <span style="font-weight:400;color:var(--mute)">(facultatif, mais recommandé)</span></label><input id="f-tel" type="tel" autocomplete="tel" placeholder="450 555-1234"></div>
       <div class="ph-box">
-        <b><svg class="glyph" width="18" height="18" viewBox="16 16 48 48" aria-hidden="true"><defs><linearGradient id="cuphoto13" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB45A"/><stop offset=".45" stop-color="#E08A3C"/><stop offset="1" stop-color="#9C4A26"/></linearGradient></defs><g fill="none" stroke="url(#cuphoto13)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="28" width="40" height="28" rx="3"/><path d="M32 28l3-5h10l3 5"/><circle cx="40" cy="42" r="8"/><circle cx="40" cy="42" r="3.5" stroke-width="1"/></g></svg> Joignez des photos (facultatif, mais ça change tout)</b>
+        <b><svg class="glyph" width="18" height="18" viewBox="16 16 48 48" aria-hidden="true"><defs><linearGradient id="cuphoto13" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6A85A"/><stop offset=".45" stop-color="#F18A2C"/><stop offset="1" stop-color="#AD541F"/></linearGradient></defs><g fill="none" stroke="url(#cuphoto13)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="28" width="40" height="28" rx="3"/><path d="M32 28l3-5h10l3 5"/><circle cx="40" cy="42" r="8"/><circle cx="40" cy="42" r="3.5" stroke-width="1"/></g></svg> Joignez des photos (facultatif, mais ça change tout)</b>
         <ul><li>Votre panneau électrique, porte ouverte (on doit voir les disjoncteurs)</li><li>L’étiquette du panneau (marque et ampérage)</li><li>L’endroit où vous voulez la borne</li><li>Le chemin du câble entre le panneau et la borne (sous-sol, garage, mur extérieur)</li></ul>
         <label class="btn btn-outline" style="cursor:pointer;display:inline-block">+ Ajouter des photos<input id="f-photos" type="file" accept="image/*" multiple hidden></label>
         <span class="note" id="ph-count" style="margin-left:10px">Aucune photo pour l’instant</span>
@@ -303,7 +303,7 @@ footer b{color:#fff}
   <!-- Étape 3 : envoyé -->
   <section id="s3" hidden>
     <div class="done">
-      <div class="ico6" aria-hidden="true"><svg class="medal" width="72" height="72" viewBox="0 0 80 80" aria-hidden="true"><defs><linearGradient id="cucourriel14" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFB45A"/><stop offset=".45" stop-color="#E08A3C"/><stop offset="1" stop-color="#9C4A26"/></linearGradient></defs><circle cx="40" cy="40" r="38" fill="rgba(255,248,238,.65)" stroke="url(#cucourriel14)" stroke-width="1.3"/><circle cx="40" cy="40" r="33.5" fill="none" stroke="url(#cucourriel14)" stroke-width=".6" opacity=".55"/><g fill="none" stroke="url(#cucourriel14)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="27" width="40" height="28" rx="2"/><path d="M21 28.5 40 42l19-13.5"/><path d="M21 54l14-12M59 54 45 42" stroke-width="1"/></g></svg></div>
+      <div class="ico6" aria-hidden="true"><svg class="medal" width="72" height="72" viewBox="0 0 80 80" aria-hidden="true"><defs><linearGradient id="cucourriel14" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F6A85A"/><stop offset=".45" stop-color="#F18A2C"/><stop offset="1" stop-color="#AD541F"/></linearGradient></defs><circle cx="40" cy="40" r="38" fill="rgba(255,248,238,.65)" stroke="url(#cucourriel14)" stroke-width="1.3"/><circle cx="40" cy="40" r="33.5" fill="none" stroke="url(#cucourriel14)" stroke-width=".6" opacity=".55"/><g fill="none" stroke="url(#cucourriel14)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="27" width="40" height="28" rx="2"/><path d="M21 28.5 40 42l19-13.5"/><path d="M21 54l14-12M59 54 45 42" stroke-width="1"/></g></svg></div>
       <h2 class="t" id="s3t">Votre estimation est en route</h2>
       <p class="sub" style="margin:0"><span id="s3s">Nous venons de l'envoyer à</span> <b id="done-mail"></b>. Vérifiez aussi vos courriels indésirables.</p>
       <div class="card" style="text-align:left;width:100%">
@@ -383,7 +383,7 @@ footer b{color:#fff}
   var map=null,markers={borne:null,panneau:null},line=null,home=null,sq=null;
   var ZP=21;function rotv(x,y,a){var c=Math.cos(a),s=Math.sin(a);return [x*c-y*s,x*s+y*c];}
   function drawSq(){if(!map)return;if(sq){map.removeLayer(sq);sq=null;}if(!st.houseSet||!home)return;var h=map.project(home.getLatLng(),ZP),a=st.ang*Math.PI/180,r=140;
-    sq=L.polygon([[-r,-r],[r,-r],[r,r],[-r,r]].map(function(q){var v=rotv(q[0],q[1],a);return map.unproject(L.point(h.x+v[0],h.y+v[1]),ZP);}),{color:'#A95631',weight:3,fill:false,dashArray:'6 6',interactive:false}).addTo(map);}
+    sq=L.polygon([[-r,-r],[r,-r],[r,r],[-r,r]].map(function(q){var v=rotv(q[0],q[1],a);return map.unproject(L.point(h.x+v[0],h.y+v[1]),ZP);}),{color:'#AD541F',weight:3,fill:false,dashArray:'6 6',interactive:false}).addTo(map);}
   function mapMsg(t){var m=$('#map-msg');m.textContent=t||'';m.style.display=t?'flex':'none';}
   function pinIcon(kind){var B=kind==='borne';
     var svg=B?'<svg width="44" height="46"><line x1="0" y1="46" x2="40" y2="6" stroke="#fff" stroke-width="2.5"/></svg>':'<svg width="46" height="44"><line x1="46" y1="0" x2="6" y2="40" stroke="#fff" stroke-width="2.5"/></svg>';
@@ -394,7 +394,7 @@ footer b{color:#fff}
       // Trajet à 90° aligné sur les murs de la maison (angle du carré orange) : même mur = ligne droite.
       var p=map.project(P,ZP),b=map.project(B,ZP),a=st.ang*Math.PI/180,u=[Math.cos(a),Math.sin(a)],v=[-Math.sin(a),Math.cos(a)],dx=b.x-p.x,dy=b.y-p.y,l1=dx*u[0]+dy*u[1],l2=dx*v[0]+dy*v[1];
       var K=map.unproject(L.point(p.x+l1*u[0],p.y+l1*u[1]),ZP),pix=Math.sqrt(dx*dx+dy*dy),mpp=pix?P.distanceTo(B)/pix:0;
-      line=L.polyline([P,K,B],{color:'#A95631',weight:4,dashArray:'8 6'}).addTo(map);
+      line=L.polyline([P,K,B],{color:'#AD541F',weight:4,dashArray:'8 6'}).addTo(map);
       st.dist=Math.max(1,Math.round((Math.abs(l1)+Math.abs(l2))*mpp*3.281));st.manual=false;}
     else if(!st.manual) st.dist=null;
     showDist();
@@ -431,7 +431,7 @@ footer b{color:#fff}
       plan.on('tileerror',function(){if(!fallback){fallback=true;vue(false);}});
       var hint=document.createElement('div');hint.className='tap';hint.id='tapHint';hint.hidden=true;$('#map').parentNode.appendChild(hint);
       map.on('click',function(e){mapMsg('');
-        if(needHouse()){st.houseSet=true;st.free=true;if(home)map.removeLayer(home);home=L.circleMarker(e.latlng,{radius:5,color:'#fff',weight:2,fillColor:'#A95631',fillOpacity:1}).addTo(map);map.setView(e.latlng,Math.max(map.getZoom(),20));drawSq();showDist();renderTools();return;}
+        if(needHouse()){st.houseSet=true;st.free=true;if(home)map.removeLayer(home);home=L.circleMarker(e.latlng,{radius:5,color:'#fff',weight:2,fillColor:'#AD541F',fillOpacity:1}).addTo(map);map.setView(e.latlng,Math.max(map.getZoom(),20));drawSq();showDist();renderTools();return;}
         placeMarker(st.mt,e.latlng);});
     } else if(st.addr){ map.setView(c,z); }
     mapMsg('');
@@ -532,13 +532,13 @@ footer b{color:#fff}
     Promise.all(jobs).then(function(){
       function c(l){var p=map.project(l,Z);return [p.x-box.x,p.y-box.y];}
       var a=st.ang*Math.PI/180;
-      if(home){var h=c(home.getLatLng()),r=140*Math.pow(2,Z-21);g.save();g.translate(h[0],h[1]);g.rotate(a);g.setLineDash([8,8]);g.strokeStyle='#A95631';g.lineWidth=3;g.strokeRect(-r,-r,2*r,2*r);g.restore();}
+      if(home){var h=c(home.getLatLng()),r=140*Math.pow(2,Z-21);g.save();g.translate(h[0],h[1]);g.rotate(a);g.setLineDash([8,8]);g.strokeStyle='#AD541F';g.lineWidth=3;g.strokeRect(-r,-r,2*r,2*r);g.restore();}
       if(markers.borne&&markers.panneau){var P=c(markers.panneau.getLatLng()),B=c(markers.borne.getLatLng()),u=[Math.cos(a),Math.sin(a)],dx=B[0]-P[0],dy=B[1]-P[1],l1=dx*u[0]+dy*u[1],K=[P[0]+l1*u[0],P[1]+l1*u[1]];
-        g.setLineDash([12,8]);g.strokeStyle='#A95631';g.lineWidth=5;g.beginPath();g.moveTo(P[0],P[1]);g.lineTo(K[0],K[1]);g.lineTo(B[0],B[1]);g.stroke();g.setLineDash([]);}
+        g.setLineDash([12,8]);g.strokeStyle='#AD541F';g.lineWidth=5;g.beginPath();g.moveTo(P[0],P[1]);g.lineTo(K[0],K[1]);g.lineTo(B[0],B[1]);g.stroke();g.setLineDash([]);}
       function dot(l,col,txt){var q=c(l);g.beginPath();g.arc(q[0],q[1],10,0,7);g.fillStyle=col;g.fill();g.lineWidth=3;g.strokeStyle='#fff';g.stroke();
         g.font='bold 15px Inter, Arial, sans-serif';var w=g.measureText(txt).width+20;g.fillStyle='rgba(20,20,20,.88)';g.beginPath();if(g.roundRect)g.roundRect(q[0]+16,q[1]-34,w,26,13);else g.rect(q[0]+16,q[1]-34,w,26);g.fill();g.fillStyle='#fff';g.fillText(txt,q[0]+26,q[1]-16);}
       if(markers.borne)dot(markers.borne.getLatLng(),'#22a35a','Borne de recharge');
-      if(markers.panneau)dot(markers.panneau.getLatLng(),'#A95631','Panneau électrique');
+      if(markers.panneau)dot(markers.panneau.getLatLng(),'#AD541F','Panneau électrique');
       g.fillStyle='rgba(20,20,20,.85)';g.fillRect(0,box.h-34,box.w,34);g.fillStyle='#fff';g.font='bold 15px Inter, Arial, sans-serif';
       g.fillText('Saran Électrique · '+(st.dist?'≈ '+st.dist+' pi de câble (à 90°, le long des murs)':'Emplacement indiqué par le client'),12,box.h-12);
       clearTimeout(t);var u2=cv.toDataURL('image/jpeg',0.85);done(u2.split(',')[1]);
@@ -582,7 +582,7 @@ footer b{color:#fff}
 </script>
 <div id="cookie" hidden style="position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:640px;margin:0 auto;background:#141414;color:#EDEDED;border-radius:14px;padding:14px 16px;font-size:14px;line-height:1.5;box-shadow:0 8px 30px rgba(0,0,0,.35);display:none;flex-wrap:wrap;gap:10px;align-items:center">
   <span style="flex:1 1 300px">On utilise des témoins (Meta) pour mesurer l’efficacité de nos publicités. Vous pouvez refuser : la page fonctionne pareil.</span>
-  <span style="display:flex;gap:8px"><button type="button" id="ck-no" style="background:transparent;color:#fff;border:1.5px solid #666;border-radius:999px;padding:8px 14px;font:inherit;font-weight:600;cursor:pointer">Refuser</button><button type="button" id="ck-ok" style="background:#A95631;color:#141414;border:0;border-radius:999px;padding:8px 16px;font:inherit;font-weight:700;cursor:pointer">Accepter</button></span>
+  <span style="display:flex;gap:8px"><button type="button" id="ck-no" style="background:transparent;color:#fff;border:1.5px solid #666;border-radius:999px;padding:8px 14px;font:inherit;font-weight:600;cursor:pointer">Refuser</button><button type="button" id="ck-ok" style="background:#AD541F;color:#141414;border:0;border-radius:999px;padding:8px 16px;font:inherit;font-weight:700;cursor:pointer">Accepter</button></span>
 </div>
 <script>
 /* Pixel Meta — chargé seulement si le visiteur accepte (Loi 25). Mettre l'ID du pixel ci-dessous. */
