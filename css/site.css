@@ -606,3 +606,57 @@ html,body{overflow-x:clip;max-width:100%}
 @media(max-width:760px){.pic-natural{height:auto!important;width:100%!important;max-height:460px;object-fit:cover!important;margin:0!important;flex:1 1 100%!important}}
 /* v10 : palette « Graphite terreux & orange signature » — liens orangés lisibles sur fonds foncés */
 [style*="background: #0A0A0A"] a[style*="AD541F"],[style*="background:#0A0A0A"] a[style*="AD541F"],.hero2 a:not([class*="btn"]),.sg-hero a:not([class*="btn"]),.dark6 a:not([class*="btn"]){color:#F5A85E!important}
+/* ===== v10.1 : accueil compact — tout voir en 2-3 défilements ===== */
+.home .hero6-in,.home .hero6-img{min-height:400px!important}
+.home .hero6-txt{padding-top:28px!important;padding-bottom:28px!important}
+.home .hero6 p{font-size:16px!important;margin-bottom:20px!important}
+.home .hero6 .eyebrow{margin-bottom:12px}
+/* Services : une seule rangée de 6 */
+.home #services.sable6{padding-top:32px!important;padding-bottom:34px!important}
+.home #services .h6{margin-bottom:18px!important;font-size:clamp(24px,2.4vw,30px)!important}
+.home #services .svc-grid{grid-template-columns:repeat(6,1fr)!important;gap:16px!important}
+.home #services .svc-grid>div img{aspect-ratio:4/3!important}
+.home #services .svc-grid h3{font-size:16px!important;padding-bottom:5px!important}
+.home #services .svc-grid p{font-size:12.5px!important;line-height:1.4!important;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.home #services .svc-grid a{font-size:12.5px!important}
+@media(max-width:1000px){.home #services .svc-grid{grid-template-columns:repeat(3,1fr)!important}}
+@media(max-width:600px){.home #services .svc-grid{grid-template-columns:repeat(2,1fr)!important}}
+/* Soumission rapide 01-02-03 */
+.home .pr6{padding:34px 0 30px!important}
+.home .pr6-head{margin-bottom:18px!important}.home .pr6 .h6{font-size:clamp(24px,2.4vw,30px)!important}
+.home .pr6-num{font-size:52px!important;margin-bottom:8px!important}
+.home .pr6-step{padding-top:18px!important}
+.home .pr6-step h3{font-size:18px!important;margin-bottom:4px!important}
+.home .pr6-step p{font-size:14px!important}
+.home .pr6-foot{margin-top:20px!important;padding-top:16px!important}.home .pr6-foot p{font-size:17px!important}
+/* Ce qui nous distingue */
+.home .why-wrap{padding-top:36px!important}
+.home .why-wrap>h2{font-size:clamp(24px,2.4vw,30px)!important}.home .why-wrap>p{margin-bottom:16px!important;font-size:15px!important}
+.home .why div{padding:18px 16px 16px!important}.home .why .medal{width:48px;height:48px}.home .ic6{margin-bottom:8px}
+.home .why h3{font-size:16px!important}.home .why p{font-size:13px!important}
+/* Équipe */
+.home .team6{padding-top:28px!important;padding-bottom:20px!important}
+.home .team6 img{height:250px!important}
+.home .team6 [style*="padding: 40px"]{padding:24px 28px!important;gap:10px!important}
+.home .team6 h2{font-size:26px!important}
+/* Avis : 4 cartes, une rangée */
+.home #avis{padding-top:28px!important;padding-bottom:28px!important}
+.home #avis h2{font-size:26px!important}
+.home #avis .avis-grid{grid-template-columns:repeat(4,1fr)!important}
+.home #avis .avis-grid>*:nth-child(n+5){display:none}
+@media(max-width:900px){.home #avis .avis-grid{grid-template-columns:repeat(2,1fr)!important}}
+/* Réalisations */
+.home #realisations.dark6{padding-top:32px!important;padding-bottom:32px!important}
+.home #realisations .h6{font-size:clamp(24px,2.4vw,30px)!important}
+.home #realisations .real-fig img{aspect-ratio:16/10!important;height:auto!important}
+.home #realisations>div:first-child{margin-bottom:16px!important}
+/* Éclairage Moderne Saran */
+.home #eclairage>div{padding:18px!important}
+.home #eclairage img[src$="equipe.jpg"]{aspect-ratio:16/9!important;flex-basis:300px!important}
+.home #eclairage img[src*="affiche"]{width:150px!important;min-width:130px!important;flex-basis:150px!important}
+.home #eclairage h2{font-size:24px!important}
+.home .cta6{padding:20px 28px!important}
+.home #realisations .real-fig{aspect-ratio:16/10!important}
+.home #realisations .real-fig img{aspect-ratio:auto!important;height:100%!important}
+.home .team6 > div{min-height:0!important}
+.home .team6 img{flex-basis:380px!important}
